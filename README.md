@@ -1,6 +1,6 @@
 # AI-Ready Cloud Homelab
 
-`ai-ready-cloud-homelab` is a free, local-first demo platform that simulates a small cloud environment with observability, storage, and reliability tooling. It is designed as a portfolio project for roles related to cloud, DevOps, infrastructure, backend engineering, and AI platform operations.
+`ai-ready-cloud-homelab` is a free, local-first demo platform that simulates a small cloud environment with observability, storage, and reliability tooling.
 
 ## What It Does
 
@@ -123,12 +123,12 @@ Use `/api/v1/files` with JSON like:
 }
 ```
 
-## Why This Project Is Strong For Hiring
+## Project Highlights
 
 - Shows platform thinking, not just app coding
 - Demonstrates observability and operations maturity
 - Uses free, widely adopted infrastructure tooling
-- Gives you concrete dashboards, logs, and recovery workflows to discuss in interviews
+- Includes concrete dashboards, logs, and recovery workflows
 
 ## GitHub Notes
 
